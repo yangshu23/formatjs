@@ -1,16 +1,16 @@
 {
-  "name": "@formatjs/intl",
+  "name": "@plato/intl",
   "description": "Internationalize JS apps. This library provides an API to format dates, numbers, and strings, including pluralization and handling translations.",
-  "version": "3.1.6",
+  "version": "3.1.6-order.1",
   "license": "MIT",
   "author": "Long Ho <holevietlong@gmail.com>",
   "sideEffects": false,
   "dependencies": {
-    "@formatjs/ecma402-abstract": "workspace:*",
-    "@formatjs/fast-memoize": "workspace:*",
-    "@formatjs/icu-messageformat-parser": "workspace:*",
-    "intl-messageformat": "workspace:*",
-    "tslib": "^2.8.0"
+    "tslib": "^2.8.0",
+    "@formatjs/icu-messageformat-parser": "2.11.2",
+    "@formatjs/ecma402-abstract": "2.3.4",
+    "intl-messageformat": "10.7.16",
+    "@formatjs/fast-memoize": "2.2.7"
   },
   "peerDependencies": {
     "typescript": "^5.6.0"

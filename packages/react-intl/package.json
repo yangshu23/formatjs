@@ -1,20 +1,20 @@
 {
-  "name": "react-intl",
+  "name": "@plato/react-intl",
   "description": "Internationalize React apps. This library provides React components and an API to format dates, numbers, and strings, including pluralization and handling translations.",
-  "version": "7.1.11",
+  "version": "7.1.11-order.6",
   "license": "BSD-3-Clause",
   "author": "Eric Ferraiuolo <edf@ericf.me>",
   "sideEffects": false,
   "types": "index.d.ts",
   "dependencies": {
-    "@formatjs/ecma402-abstract": "workspace:*",
-    "@formatjs/icu-messageformat-parser": "workspace:*",
-    "@formatjs/intl": "workspace:*",
     "@types/hoist-non-react-statics": "^3.3.1",
     "@types/react": "16 || 17 || 18 || 19",
     "hoist-non-react-statics": "^3.3.2",
-    "intl-messageformat": "workspace:*",
-    "tslib": "^2.8.0"
+    "tslib": "^2.8.0",
+    "intl-messageformat": "10.7.16",
+    "@formatjs/icu-messageformat-parser": "2.11.2",
+    "@formatjs/intl": "npm:@plato/intl@3.1.6-order.1",
+    "@formatjs/ecma402-abstract": "2.3.4"
   },
   "peerDependencies": {
     "react": "16 || 17 || 18 || 19",
